@@ -1,0 +1,1 @@
+praesenta-attestation-anchor session=2026-12-13 lines=3041 tail_sha256=cdc47ae7d41a84d67183e80f51d0251339a98e58dc40dc71396aeb4790acff18
