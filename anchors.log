@@ -146,3 +146,4 @@ praesenta-attestation-anchor session=2026-12-21 lines=3258 tail_sha256=d41ff140d
 praesenta-attestation-anchor session=2026-12-22 lines=3260 tail_sha256=141111fd4528f633cce90c73c87428ebfd9e0709073525eecd178d88adb552fa
 praesenta-attestation-anchor session=2026-12-23 lines=3324 tail_sha256=5622013d83b03e594835f22b022964aa6d2e5470f60ceaf4ac30461b80d3e61d
 praesenta-attestation-anchor session=2026-12-24 lines=3357 tail_sha256=9fe46b1d85c14ce2ef69b44b62d212629a0f8965c5110af26f9ed12a900b4020
+praesenta-attestation-anchor session=2026-12-25 lines=3359 tail_sha256=80cf58a66c3a76780699f00efdc061abb96faff431912e938f66bdf9bb46723b
